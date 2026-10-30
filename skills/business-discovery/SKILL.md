@@ -8,8 +8,8 @@ description: Classify contracts, proposals, meeting notes, raw transcripts, scre
 ## 按需事实源
 
 1. 复用已核对的根目录 `AGENTS.md`，源文件变化时再读。
-2. `project.config.json`。
-3. `docs/business-baseline.md`（业务实例）或现有探索材料（Kit 示例）。
+2. 已选业务项目存在时读取 `project.config.json`；无项目时不要求此文件，也不读取 Kit 根状态代替业务状态。
+3. 已有 `docs/business-baseline.md`（业务实例）或用户提供的探索材料；不存在时先在会话中整理，不初始化工程。
 4. 用户明确指定的资料；不得自行扫描其他业务项目。
 
 读取 `references/discovery-checklist.md` 执行来源分类和新人防遗漏检查。
@@ -32,7 +32,7 @@ description: Classify contracts, proposals, meeting notes, raw transcripts, scre
    - 风险。
 4. 同一问题存在不同说法时列出冲突。
 5. 标明谁发起、谁处理、谁履约、谁处理异常、谁查看和谁统计。
-6. 生成下一轮访谈问题和首版 Demo 验证目标。
+6. 按本轮目标输出材料整理结果和必要问题；用户明确只要整理时到此结束，不主动进入 Demo 规划。以下步骤仅用于用户希望规划或构建 Demo 的任务。
 7. AI 推荐“业务方案、原型呈现、生成工作流”中的一个或多个评审目标，并请产品经理用自然语言确认主要目标。
 8. 按内容判断输入为“充分、部分充分、不充分”，分别列出已知、缺失、可继续、需确认和禁止推进的内容；不得按文件数量判断。
 
@@ -54,7 +54,7 @@ description: Classify contracts, proposals, meeting notes, raw transcripts, scre
 
 ## 输出
 
-V0.3 业务实例只更新同一份 `docs/business-baseline.md`，其中明确区分：
+无项目时在会话中交付结果；只有用户要求保存且目标位置明确时才保存材料，不为探索创建业务工程。已有业务实例按本轮范围更新同一份 `docs/business-baseline.md`，其中明确区分：
 
 - 验证目标；
 - 角色；
@@ -66,13 +66,17 @@ V0.3 业务实例只更新同一份 `docs/business-baseline.md`，其中明确�
 每个待确认问题包含确认方、阻断程度和最晚确认节点。
 快速模式不创建正式 CR。如果持续迭代中的问题阻断当前 CR，同时形成 `waiting-human` 介入单，只保留一个当前必须回答的问题。
 
-输入部分充分时先生成 `docs/demo-blueprint.md`，让产品经理确认菜单与页面范围、核心流程串联、必要配置和代表性异常。菜单、字段和操作由 AI 基于来源分层提出候选，不要求产品经理预先列全或逐字段确认。
+用户希望构建 Demo 且输入部分充分时，先形成蓝图（无项目在会话中，已有项目使用 `docs/demo-blueprint.md`），让产品经理确认菜单与页面范围、核心流程串联、必要配置和代表性异常。菜单、字段和操作由 AI 基于来源分层提出候选，不要求产品经理预先列全或逐字段确认。
 
 ## 退出条件
 
 - 事实和假设分离。
 - 核心角色与对象明确。
 - 主流程可以完整讲述。
-- Demo 验证目标明确。
+- 用户希望做 Demo 时，Demo 验证目标明确；单纯材料整理完成其请求即可。
 - 阻断问题已确认或显式记录为假设。
 - 关键事实、冲突和问题均可追溯到来源。
+
+## Demo 结构完整性
+
+用户要求构建业务 Demo 时，按 [最小业务闭环](../prototype-sop-orchestrator/references/business-completeness.md) 提出范围内对象、管理列表、操作工作台和执行任务的必要区分及页面覆盖候选。只整理材料时不执行此项。结构性范围由产品确认，行业惯例和候选策略不升级为正式业务事实。

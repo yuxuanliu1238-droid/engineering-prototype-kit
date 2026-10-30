@@ -126,3 +126,36 @@ button { cursor: pointer; }
 .modal > div { display: flex; gap: 10px; }
 .modal > div button { flex: 1; height: 38px; border: 1px solid #dce2ea; border-radius: 6px; background: #fff; }
 @media (max-width: 1280px) { .review-main { width: 1040px; } .business-content > main { padding-left: 24px; padding-right: 24px; } }
+
+/* Admin baseline: dense list-first shell; product tokens are separate from review UI. */
+:root { --admin-brand: #ef2632; --admin-link: #1b72e8; --admin-nav: #101825; --admin-bg: #f5f7fa; --admin-panel: #fff; --admin-ink: #1b2430; --admin-muted: #737f8f; --admin-line: #e3e8ef; }
+[hidden] { display: none !important; }
+.app-shell { grid-template-columns: 224px minmax(0, 1fr); background: var(--admin-bg); color: var(--admin-ink); font-size: 14px; }
+.app-shell > aside { background: var(--admin-nav); padding: 16px 8px; }
+.app-shell > aside .brand { min-height: 40px; padding: 0 12px 16px; }
+.app-shell > aside nav button, .menu-group summary { display: flex; align-items: center; gap: 10px; width: 100%; height: 38px; padding: 0 12px; font-size: 14px; border: 0; border-radius: 6px; color: #94a2b5; background: transparent; text-align: left; cursor: pointer; }
+.menu-group { margin: 8px 0; } .menu-group summary { list-style: none; } .menu-group summary::-webkit-details-marker { display: none; }
+.menu-group .chevron { margin-left: auto; } .menu-group:not([open]) > summary .chevron { transform: rotate(-90deg); }
+.menu-children { padding-left: 12px; } .menu-children .menu-children { padding-left: 12px; }
+.app-shell > aside nav button.active { border-left: 3px solid var(--admin-brand); color: white; background: linear-gradient(90deg, #ef26322b, transparent); }
+.business-content { min-width: 0; } .business-header { height: 52px; background: var(--admin-panel); display: flex; align-items: center; justify-content: space-between; padding: 0 20px; border-bottom: 1px solid var(--admin-line); }
+.business-header small { color: var(--admin-muted); }
+.page-tabs { display: flex; height: 42px; background: var(--admin-panel); border-bottom: 1px solid var(--admin-line); }
+.page-tabs > button { width: 32px; flex-shrink: 0; } .page-tabs button { border: 0; background: transparent; color: var(--admin-muted); }
+.page-tabs nav { display: flex; flex: 1; overflow-x: auto; min-width: 0; scrollbar-width: thin; }
+.page-tabs nav > span { display: inline-flex; white-space: nowrap; align-items: center; border-bottom: 2px solid transparent; }
+.page-tabs nav > span > button:first-child { padding: 0 16px; height: 38px; }.page-tabs nav > span > button:last-child { padding: 0 10px; }
+.page-tabs nav > .selected { border-bottom-color: var(--admin-brand); } .page-tabs .selected button { color: var(--admin-brand); }
+.business-content > main { padding: 16px; } .business-content .page-header { margin: 0 0 12px; padding: 0; min-height: 0; } .business-content .page-header h1 { margin: 0; font-size: 20px; font-weight: 600; }
+.business-content .panel { border-radius: 8px; box-shadow: none; padding: 16px; } .business-content .tools { padding-bottom: 16px; border-bottom: 1px solid var(--admin-line); }
+.business-content .tools label { display: flex; align-items: center; gap: 8px; }.business-content input { font-size: 13px; }
+.business-content .table > header { min-height: 42px; } .business-content .table > div { min-height: 50px; }
+.business-content .table > div:hover { background: var(--admin-bg); } .business-content .table > div.focused { background: var(--admin-panel); }
+.business-content .table-action { color: var(--admin-link); background: transparent; padding: 0; }
+.business-content .primary { background: var(--admin-brand); } .business-content button { min-height: 34px; border-radius: 6px; }
+.business-content .badge { border-radius: 4px; }.business-content .drawer > main { overflow: auto; }
+.list-toolbar { display: flex; gap: 8px; margin-bottom: 12px; }.list-toolbar button, .pagination button { border: 1px solid var(--admin-line); background: var(--admin-panel); padding: 0 12px; }
+button:disabled { cursor: not-allowed; color: var(--admin-muted); background: var(--admin-bg); }
+.pagination { display: flex; gap: 12px; align-items: center; justify-content: flex-end; margin-top: 16px; color: var(--admin-muted); font-size: 13px; }.empty-state { text-align: center; padding: 32px; color: var(--admin-muted); }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--admin-link); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; scroll-behavior: auto !important; } }

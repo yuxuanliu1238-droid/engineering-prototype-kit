@@ -1,10 +1,13 @@
 import reviewConfig from "./review-scenarios.json";
 export { reviewConfig };
 export const NAVIGATION = [
-  ["overview", "总", "工作台"],
-  ["records", "单", "业务列表"],
-  ["rules", "规", "规则配置"],
-  ["exceptions", "异", "异常中心"],
+  { id: "operations", icon: "records", label: "业务管理", children: [
+    { id: "records", icon: "records", label: "业务列表" },
+    { id: "exceptions", icon: "alert", label: "异常中心" },
+  ] },
+  { id: "settings", icon: "settings", label: "系统配置", children: [
+    { id: "rules", icon: "settings", label: "规则配置" },
+  ] },
 ];
 export const SOURCE_LABELS = {
   "material-explicit": "材料明确",

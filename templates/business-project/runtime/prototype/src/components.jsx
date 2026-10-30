@@ -5,25 +5,18 @@ export function Badge({ children, tone = "plain" }) {
 export function SourceBadge({ source }) {
   return <span className={`source ${source}`}>{SOURCE_LABELS[source] || source}</span>;
 }
-export function Header({ title, subtitle }) {
-  return (
-    <header className="page-header">
-      <div>
-        <p>{{PROJECT_NAME}} / {title}</p>
-        <h1>{title}</h1>
-        <span>{subtitle}</span>
-      </div>
-      <div className="avatar">PM</div>
-    </header>
-  );
+export function Header({ title }) {
+  return <header className="page-header"><h1>{title}</h1></header>;
 }
-export function DemoNotice() {
-  return (
-    <div className="notice">
-      <i />
-      当前为快速验证 Demo，页面内容和数据需根据已确认蓝图逐步替换。
-    </div>
-  );
+// Review context belongs to ReviewCenter / EvaluationBar; never repeat a tutorial banner in business pages.
+export function DemoNotice() { return null; }
+export function NavIcon({ type }) {
+  const paths = {
+    records: "M5 4h14v16H5z M8 8h8 M8 12h8 M8 16h5",
+    alert: "M12 3 2 21h20L12 3z M12 9v5 M12 17v1",
+    settings: "M4 7h16 M4 17h16 M8 4v6 M16 14v6",
+  };
+  return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d={paths[type] || paths.records} /></svg>;
 }
 export function PanelTitle({ title, action, onClick }) {
   return (

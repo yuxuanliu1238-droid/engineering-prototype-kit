@@ -14,7 +14,7 @@ description: Run a read-only audit across task control, decisions, state machine
 1. 复用已核对的 `AGENTS.md`，源文件变化时再读。
 2. `docs/review/review-baseline.md`。
 3. `docs/review/review-checklist.md`。
-4. 当前有效业务基线，以及需求实际触达的决策和状态机。
+4. 当前有效业务基线、明确采用的在线需求/接口修订，以及需求实际触达的决策和状态机。
 5. 受审页面契约（如已触发）、原型和生成说明。
 6. 受审 CR 的执行状态、AI 策略、就绪检查、人工介入和产物。
 
@@ -32,6 +32,10 @@ description: Run a read-only audit across task control, decisions, state machine
 8. 按“同一基线规则 + 同一业务根因 + 同一修正动作”去重。
 9. 汇总 P0/P1/P2 和确认优先级。
 
+## UI 检查
+
+界面输出纳入审查范围时，对照 [Demo UI 基线](../page-contract-and-spec/references/demo-ui-standard.md) 检查真实渲染：菜单层级和图标、面包屑与页签、默认核心列表、筛选分页、常规操作适用性、业务页教学说明残留。卡片仪表盘仅在有明确业务依据时适用；无业务依据的删除或导入按钮不是完整性加分。
+
 ## 判断规则
 
 - “没写”不等于“写错”。
@@ -47,6 +51,11 @@ description: Run a read-only audit across task control, decisions, state machine
 - Page、Action、State 退役后，当前事实源、路由、测试、fixture 或生成内容中的残留必须报告；历史快照和归档中的追溯记录不应误报。
 - 检查点确认不等于正式交付授权，未明确请求的二进制产物不得生成。
 - 历史材料不能压制当前决策。
+- 采用的在线正文与本地决策冲突时报告待统一，不以版本名称或更新时间自动覆盖；快照、草稿、镜像不能作为第二份当前正文。
+- 对照需求、接口和 Demo，记录“业务事项—需求依据—接口约定—Demo 行为—差异—确认方”；将问题归为业务确认、产品统一、研发约定。
+- 基线修订改变后，旧对照结论标记“未按新基线验证”；离线 `documents:validate` 通过不证明在线仍是最新。
+- 验收失败先定位业务规则、状态、接口、页面或测试的根因并引用源证据，不以放宽已确认规则或验收来消除失败。业务意图确需变更时先由产品经理确认，再重验直接受影响产物。
+- 按风险选少量关键规则，用违反规则的错误实现检验测试能否发现问题；不要求每个项目建立错误变体集。
 - 快速验证不得因缺少正式 CR、领域模型或页面契约而报缺失。
 - 持续迭代只检查风险活动要求和本条需求触达范围，未审计模块不冒充已治理。
 - AI 不得自行确认风险、业务规则、模式切换或需求完成。
@@ -70,3 +79,9 @@ description: Run a read-only audit across task control, decisions, state machine
 - 没有把缺失误判成冲突。
 - 每条问题可追溯且有明确回写目标。
 - 复盘只形成审查发现，不直接修改或启动 CR；后续交给 `$change-and-delivery-governance`。
+
+列表 UI 审查还需检查：内容区是否重复菜单名称；一个单元格是否混合多个独立业务字段。分别记录标题冗余与字段合并问题，不以视觉紧凑为理由接受合并列。
+
+## 最小业务闭环审查
+
+受审范围包含新建业务 Demo 或最小版本完整性时，按 [最小业务闭环](../prototype-sop-orchestrator/references/business-completeness.md) 核对对象页面覆盖、工作台与任务的来源关联、策略对照结果和代表性异常。报告缺失入口、固定示例、配置未消费及状态回写不一致；已声明非范围且不破坏当前目标的能力不报必补。构建通过不证明业务闭环成立。

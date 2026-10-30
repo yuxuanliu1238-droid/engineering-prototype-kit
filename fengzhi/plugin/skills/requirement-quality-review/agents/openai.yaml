@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求质量审查"
+  short_description: "Audit traceability, freshness, validation, and gate consistency"
+  default_prompt: "Use prototype-studio:requirement-quality-review to run a read-only audit of task control, evidence, and product consistency."

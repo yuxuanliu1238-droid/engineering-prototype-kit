@@ -3,7 +3,11 @@
 ## 项目模式
 
 任何阶段都不得自动跳过人工门禁。
-进入 `EXECUTE` 前必须同时满足 `execution-allowed` 和 `execution-ready`。
+持续迭代 CR 进入 `EXECUTE` 前必须同时满足 `execution-allowed` 和 `execution-ready`。快速验证使用已确认范围和实施授权，不因此创建 CR。
+
+## 入口与任务路径
+
+先按 SKILL.md 判断是否为普通问答、无项目探索、新建或已有项目；按 `task-paths.md` 选择本次必要活动。任务类型不改变项目模式；缺少项目不自动生成配置。以下路由不要求所有专项顺序运行。
 
 ## 自然语言请求路由
 
