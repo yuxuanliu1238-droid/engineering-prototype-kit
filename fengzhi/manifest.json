@@ -3,7 +3,7 @@
   "id": "prototype-studio",
   "version": "0.4.0-fz.2",
   "upstreamVersion": "0.4.0",
-  "upstreamCommit": "a2ec5d0b2f099fd140b6ea59d0b2ec410d5b08e7",
+  "upstreamCommit": "9d38bd2206a5bb3bb756e167bde715e7f43aa0b3",
   "packageManager": "pnpm@10.12.4",
   "skills": [
     "prototype-sop-orchestrator",
@@ -20,7 +20,7 @@
     "kit/.github/workflows/kit.yml": "57068dcb813b5bd980153231fc0ed20d68ec6efe9d9b95bf8aa9634b51690add",
     "kit/.gitignore": "d01ab4e65fb76a77f209af7535a27e70434a1706eb4fc165a6b1bdabd06e01e5",
     "kit/.npmrc": "3b88d1057add6f92ec23dc22dd017e312ded13a042deb0ba6f08bad85d936456",
-    "kit/AGENTS.md": "20b1a7fd909aac9c2b3acf63a7e37d40c64d5b4d39ee3032748c4b682e3bf2bd",
+    "kit/AGENTS.md": "97281b38370390cff310d9cd9ccaf4206ff814333a7ab591fa5f5b5a642035c1",
     "kit/docs/assets/readme-b2b-demo.png": "0114d984f47656647bc324c5d765918eabb64facb6f7b4a3939cf7dc1619279d",
     "kit/docs/assets/readme-mobile-flow.jpg": "cc507e9f22d1071c977f62dfd904b30254767cef3304cf610b26fb6b2c48e7bf",
     "kit/docs/assets/readme-review-center.png": "6a3ad86b8e1b93f7a99fc51491852fc082265e8c235444e9ff18277f9dc404bf",
@@ -215,7 +215,7 @@
     "kit/skills/page-contract-and-spec/agents/openai.yaml": "c966f335a7cc3bd658f8b6d114f3ab3d2301047198c1f702392f9b810417ca58",
     "kit/skills/page-contract-and-spec/references/business-documents.md": "a8acb5d497734369e30a17e97bb35e77fee96a45f3904bbee9ebc5365a653dd1",
     "kit/skills/page-contract-and-spec/references/contract-spec-format.md": "1705688385b1a39f7dad5fcaf0bbedfc3b0725f5f73259150d7e1928ae0d0fdf",
-    "kit/skills/page-contract-and-spec/references/demo-ui-standard.md": "e2d06dbf31820117b2d097372ef5561e218fd654f87fce4cfaaa3e92d6bc61ef",
+    "kit/skills/page-contract-and-spec/references/demo-ui-standard.md": "d59943d7a715bddf9e9587f5680ccd833b964305234bc51a19c478ede1ae56f6",
     "kit/skills/page-contract-and-spec/SKILL.md": "651d2195930d11e15f200df6f6fc30875e1e7ddc5c7af3bc151582f082605430",
     "kit/skills/prototype-change-retrospective/agents/openai.yaml": "16effa77c24373ce9e909e1eece3b72de6adfe096ea2a3d95de08b6628ba1e70",
     "kit/skills/prototype-change-retrospective/references/retrospective-format.md": "e1505a190c534b0afc1fc49e3a44303c8c72ad73869ad4ca9804ea897ceebd4f",
@@ -250,7 +250,7 @@
     "kit/templates/business-project/optional/documents/document-baseline.json": "8a62fdf1eda853521d372aade8bf22b568d870a6b2448c6b365883fc472b4641",
     "kit/templates/business-project/optional/documents/interface-specification.md": "b273be31b7bcbd786542cf2f481c97615f5dc35d67bf5045e6c040d2161719dd",
     "kit/templates/business-project/optional/domain/docs/business-model.md": "622ebf3d844528bf7b517e3e349d21e000e49241bef3b5fbc3d4f8fa9e0fb2e9",
-    "kit/templates/business-project/runtime/AGENTS.md": "3742c6a455ff6ea2e174064471763d80135c0ee59ac6774bf72bfe067de37251",
+    "kit/templates/business-project/runtime/AGENTS.md": "fd5c9eba51f80e0357bd8fdcb7466b820ab2a01c9d0edf4abab236cbb65807b7",
     "kit/templates/business-project/runtime/inbox/README.md": "55b494b1926a3cb4b6d69ef31e9766fb6d2ed0210a010e9cf59598f737aad2c7",
     "kit/templates/business-project/runtime/package.json": "c913c6f960a81b1134eb3c6f3d042d9c25194d2b8fc9a6393fd9f6bef99fe804",
     "kit/templates/business-project/runtime/pnpm-workspace.yaml": "fad6c264309df06283890a646f53fcb513d0c10c3771ccd9e48c1b295f82c5e2",
@@ -294,7 +294,7 @@
     "plugin/skills/page-contract-and-spec/agents/openai.yaml": "14c738408321ef997c635f9529c2b162792d48e5d10dd610cda8472a615fe35c",
     "plugin/skills/page-contract-and-spec/references/business-documents.md": "a8acb5d497734369e30a17e97bb35e77fee96a45f3904bbee9ebc5365a653dd1",
     "plugin/skills/page-contract-and-spec/references/contract-spec-format.md": "1705688385b1a39f7dad5fcaf0bbedfc3b0725f5f73259150d7e1928ae0d0fdf",
-    "plugin/skills/page-contract-and-spec/references/demo-ui-standard.md": "e2d06dbf31820117b2d097372ef5561e218fd654f87fce4cfaaa3e92d6bc61ef",
+    "plugin/skills/page-contract-and-spec/references/demo-ui-standard.md": "d59943d7a715bddf9e9587f5680ccd833b964305234bc51a19c478ede1ae56f6",
     "plugin/skills/page-contract-and-spec/SKILL.md": "84ddca73c7a7d1f92f8f07d951a23d70d6e1674e8c5d8b21d5a8b86941874905",
     "plugin/skills/prototype-change-retrospective/agents/openai.yaml": "021469e392c8f3fec6608871cae36cc0665ee8ab6fac4c4fa4a1c546fc9f169a",
     "plugin/skills/prototype-change-retrospective/references/retrospective-format.md": "e1505a190c534b0afc1fc49e3a44303c8c72ad73869ad4ca9804ea897ceebd4f",
@@ -313,6 +313,6 @@
     "plugin/skills/scenario-evidence-capture/scripts/validate-evidence-plan.mjs": "df5f7f1567e3312debcda346c4eaab078286a98f1a7d6ed72ae82e9f1922db81",
     "plugin/skills/scenario-evidence-capture/SKILL.md": "f74fa3b65fbac902dbbe403d8f213e406ff0e467c6eb80f7a06178f1fe710ec5",
     "plugin/skills/skill-boundaries.json": "0dfab29a7baa4779d5371924dd53fedc3c2ddd933884aa494f0d81f21e0712e2",
-    "README.md": "2c9b5ba008eb51437ccd6dd3a1691b24aafd2cd73fadaace5c4de4f998f4872e"
+    "README.md": "191943579f001c0ba38ffd9ed6a9bd07acd436bbfc744e37a219614892f8f563"
   }
 }
