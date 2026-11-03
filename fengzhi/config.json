@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "prototype-studio",
-  "version": "0.4.0-fz.2",
+  "version": "0.4.0-fz.3",
   "upstreamCommit": "a2ec5d0b2f099fd140b6ea59d0b2ec410d5b08e7",
   "packageManager": "pnpm@10.12.4",
   "description": "原型工坊：需求、原型、评审与研发交接",

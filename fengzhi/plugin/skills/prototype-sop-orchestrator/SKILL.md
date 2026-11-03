@@ -9,6 +9,7 @@ description: Start or continue an engineering prototype task, identify its proje
 创建业务项目时从工具包根运行生成器；业务项目中的校验、状态与文档以当前已选业务项目为准。
 不要把生成产物写入安装包，不在用户全局技能目录或 CLAUDE.md 中复制本工作流。
 引用其他专项技能时使用 `prototype-studio:<技能名>`；先检查已安装工具与项目 package.json，勿把资源存在当作依赖已安装。
+执行生成、安装依赖、构建或预览前，从工具包根运行 `node scripts/runtime-check.mjs`；Node 与 pnpm 任一未就绪时，引导用户使用客户端“原型运行环境 → 安装指引”，不要自动安装或改写全局环境。
 
 
 # 工程化原型导航员
@@ -32,6 +33,8 @@ description: Start or continue an engineering prototype task, identify its proje
 ## 最小任务路径
 
 本次任务类型与项目治理模式分开：梳理材料、新建 Demo、局部修改、业务变更、评审或交接都不是新的 `currentMode`。已有项目沿用已确认模式，已确认材料按变化范围复核。
+
+涉及创建业务项目、安装项目依赖、构建或预览原型时，先从 Kit 根目录运行 `node scripts/runtime-check.mjs`；JSON 结果中的 `node.ready` 和 `pnpm.ready` 都为 `true` 才继续执行对应动作。任一项为 `false` 时，向用户说明缺失或版本不符、给出客户端“原型运行环境 → 安装指引”的路径，并只继续不依赖运行环境的整理、文档、契约和只读检查。不要自动安装 Node、pnpm 或修改用户全局环境。
 
 按 `references/task-paths.md` 选择一条满足目标的最短路径，只加载实际需要的专项。各路径明确必要输入、按需活动和停止点；涉及业务结果的变化不能因文字少或页面少被当作局部修改。
 

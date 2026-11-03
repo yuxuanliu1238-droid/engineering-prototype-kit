@@ -34,6 +34,20 @@ try {
   const actual = await fs.realpath(path.join(project, "node_modules/fflate"));
   assert.ok(actual.startsWith(await fs.realpath(project)), "依赖不得指向宿主 Kit");
   console.log(run(["build"]));
+  const bundleFiles = (await fs.readdir(path.join(project, "prototype/dist/assets"), { withFileTypes: true }))
+    .filter((entry) => entry.isFile())
+    .map((entry) => entry.name)
+    .sort();
+  assert.equal(
+    bundleFiles.some((file) => /^index-[^.]+\.js$/.test(file)),
+    true,
+    "缺少主 bundle",
+  );
+  assert.equal(
+    bundleFiles.some((file) => /^comparison-review-[^.]+\.js$/.test(file)),
+    false,
+    "懒加载 chunk 未合入主 bundle，单文件打包会丢失 /compare",
+  );
   await fs.mkdir(path.join(ROOT, "dist/verification"), { recursive: true });
   await fs.writeFile(
     path.join(ROOT, "dist/verification/install.json"),

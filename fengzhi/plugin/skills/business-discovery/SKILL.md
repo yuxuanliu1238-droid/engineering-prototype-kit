@@ -9,6 +9,7 @@ description: Classify contracts, proposals, meeting notes, raw transcripts, scre
 创建业务项目时从工具包根运行生成器；业务项目中的校验、状态与文档以当前已选业务项目为准。
 不要把生成产物写入安装包，不在用户全局技能目录或 CLAUDE.md 中复制本工作流。
 引用其他专项技能时使用 `prototype-studio:<技能名>`；先检查已安装工具与项目 package.json，勿把资源存在当作依赖已安装。
+执行生成、安装依赖、构建或预览前，从工具包根运行 `node scripts/runtime-check.mjs`；Node 与 pnpm 任一未就绪时，引导用户使用客户端“原型运行环境 → 安装指引”，不要自动安装或改写全局环境。
 
 
 # 业务探索
