@@ -3,7 +3,7 @@
   "id": "prototype-studio",
   "version": "0.4.0-fz.3",
   "upstreamVersion": "0.4.0",
-  "upstreamCommit": "6401c34f20ae6035748e76ec8fcffb8034a1e182",
+  "upstreamCommit": "423d82e35536543e788a27af02a895fd324c0ccc",
   "packageManager": "pnpm@10.12.4",
   "skills": [
     "prototype-sop-orchestrator",
@@ -26,6 +26,7 @@
     "kit/docs/assets/readme-mobile-flow.jpg": "cc507e9f22d1071c977f62dfd904b30254767cef3304cf610b26fb6b2c48e7bf",
     "kit/docs/assets/readme-review-center.png": "6a3ad86b8e1b93f7a99fc51491852fc082265e8c235444e9ff18277f9dc404bf",
     "kit/docs/assets/readme-rule-config.png": "9a0c06497424216128becd88e9c1604884b1da9356097434a8266f19960b637d",
+    "kit/docs/assets/readme-scenario-navigation.png": "e3a2be53d24c5a803d17a04d0b53f741a568d3749945153363848f2b01fa3d13",
     "kit/docs/assets/README.md": "9576d92516535e6eaa5b533fd9d8fe04fb0c2b1bb4b2de6436c29056988bf46c",
     "kit/docs/decisions/negative.md": "3f10f49a8b04477a6b4be77884d6ea7480c3298aa2e594b13ab55e865b7881b4",
     "kit/docs/decisions/positive.md": "436382e370d344b6002033bcaa43bfa967c98130716ab0be8c43bb3756a559fd",
@@ -118,7 +119,7 @@
     "kit/prototype/src/main.jsx": "c74c6bbb5f94cd1c995b2a352c243f16b229b8f1b8628933ad8c2ec4282524e6",
     "kit/prototype/src/styles.css": "1d3dd1d586c12feb8fcdb387775095d15fd97318dde64357448a38920d600451",
     "kit/prototype/vite.config.mjs": "cfaeb7d25f66814818c37ffd32df2d62c80472597ae5e48989358ac60eb216ff",
-    "kit/README.md": "32e6651525c5bc93dd893235abb960dc5309a9ef8166e6e749e63e3a8ca4208b",
+    "kit/README.md": "bd456bea6ef1c18e3bbcfb8f783e2fb61f7b2ee4a27ecedec4269f04489d0638",
     "kit/scripts/archive-policy.mjs": "05dfa7e12554c67437fbedfeae3605b2172d8298b65db5464a27d2bac89dbadc",
     "kit/scripts/business-runtime.mjs": "ea28a2f3f00e5132141db4472cae54e1f61bb2b2d6d8991870f1d7734bfe6c48",
     "kit/scripts/check-current.mjs": "13f7159f32a4f64bcec770d41e72ef38447d24094e62ae52b1be6e5b766ed20e",
@@ -317,6 +318,6 @@
     "plugin/skills/scenario-evidence-capture/scripts/validate-evidence-plan.mjs": "df5f7f1567e3312debcda346c4eaab078286a98f1a7d6ed72ae82e9f1922db81",
     "plugin/skills/scenario-evidence-capture/SKILL.md": "367c87ea273f2afd3076f849b01c2705c017345fe28b5d69b1cff66f8ab0a22b",
     "plugin/skills/skill-boundaries.json": "0dfab29a7baa4779d5371924dd53fedc3c2ddd933884aa494f0d81f21e0712e2",
-    "README.md": "2beaf153b234117a3abd9ec397a5edda515cacd10cb38502ceffa3640246c2c8"
+    "README.md": "6fa75f0525023c6190386ea12afc6d376529f259d9a3d655e6d6214d3f88cc00"
   }
 }
