@@ -94,3 +94,7 @@ V0.3 业务实例的条件性事实源固定为 `prototype/src/contracts/contrac
 ## 业务页面覆盖
 
 构建或补齐业务 Demo 时，对照 [最小业务闭环](../prototype-sop-orchestrator/references/business-completeness.md) 核对每个范围内对象的列表、产生方式、编辑与详情、状态限制和关联页面。不能用工作台替代列表，也不能仅因有按钮就判定操作已实现。新增 / 编辑 / 详情不必分设菜单，系统生成对象不强制手动新建。策略界面必须与实际执行结果关联。
+
+## 字段与配置一致性
+
+涉及基础资料同步、可维护数据字典或配置联动时，读取 `references/field-and-dictionary-consistency.md`，按其中字段对照模板核对页面、配置和接口；验收实际使用位置，不将项目专属字段推广为默认业务需求。
